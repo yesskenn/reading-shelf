@@ -24,9 +24,10 @@
         </div>
         <div id="publicLibrary">
           <div id="bookForm">
-            <form id="frm" class="getNewBook bookCover">
+            <form id="frm" class="getNewBook bookCover" novalidate>
               <label for="title"
-                >Book Title <input type="text" name="title" id="title"
+                >Book Title
+                <input type="text" name="title" id="title" minlength="2"
               /></label>
               <label for="author"
                 >Author <input type="text" name="author" id="author"
@@ -44,7 +45,7 @@
                   type="number"
                   name="pages"
                   id="pages"
-                  min="1"
+                  min="9"
                   placeholder="##"
                   aria-label="number of pages"
               /></label>
@@ -52,7 +53,9 @@
                 >Did you read it?
                 <input type="checkbox" name="didRead" id="didRead"
               /></label>
-              <input type="submit" id="submit-btn" value="Add To Shelf" />
+              <button type="submit" id="submit-btn" value="Add To Shelf">
+                Add to Shelf
+              </button>
             </form>
           </div>
         </div>
