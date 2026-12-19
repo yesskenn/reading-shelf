@@ -2,21 +2,22 @@
 
 A lightweight web app for organizing UX and web development -related reading resources. Built with vanilla JavaScript using state management, DOM manipulation, and dynamic UI updates.
 
-## Features
+                            ╱|、
+                          (˚ˎ 。7
+                           |、˜〵
+                          じしˍ,)ノ
+
+## Key Features
 
 - Add new reading resources
 - Remove resources
 - Mark resources as read or unread
 - Dynamic interface updates
+- Form validation
 - Unique IDs for reliable data management
 
-## Tech Stack
+## Built With
 
 - HTML
 - CSS
 - JavaScript
-
-## Live Demo
-
-[https://yessikenney.com/reading-shelf](https://yessikenney.com/reading-shelf)
-
