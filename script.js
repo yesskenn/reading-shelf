@@ -234,12 +234,3 @@ function removeBook() {
 
 let numberOfPages = document.getElementById("pages");
 let bookTitleInput = document.getElementById("title");
-
-bookTitleInput.addEventListener("input", () => {
-  if (bookTitleInput.validity.tooShort) {
-    bookTitleInput.setCustomValidity("Enter more than one character");
-    console.log("BOOO");
-  } else {
-    bookTitleInput.setCustomValidity("");
-  }
-});

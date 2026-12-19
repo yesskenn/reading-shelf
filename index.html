@@ -24,21 +24,33 @@
         </div>
         <div id="publicLibrary">
           <div id="bookForm">
-            <form id="frm" class="getNewBook bookCover" novalidate>
+            <form id="frm" class="getNewBook bookCover" action="" onsubmit="return validateForm()">
               <label for="title"
                 >Book Title
-                <input type="text" name="title" id="title" minlength="2"
+                <input type="text" name="title" id="title" minlength="1"
+                maxlength="80"
+                required
               /></label>
+              <p id="name-error" class="error"></p>
               <label for="author"
                 >Author <input type="text" name="author" id="author"
+                minlength="2"
+                maxlength="80"
+                placeholder="Aristotle"
               /></label>
+              <p id="name-error" class="error"></p>
               <label for="topic"
                 >Topic <em>(separate with commas)</em>
                 <input type="text" name="topic" id="topic"
               /></label>
               <label for="format"
-                >Format <input type="text" name="format" id="format"
-              /></label>
+                >Format <select name="format" id="format"
+              />
+            <option value="digital">Digital</option>
+
+              <option value="physical">Physical</option>
+              <option value="both">Both</option>
+            </label>
               <label for="pages"
                 >Pages
                 <input
@@ -48,14 +60,14 @@
                   min="9"
                   placeholder="##"
                   aria-label="number of pages"
+                  required
               /></label>
               <label for="didRead"
                 >Did you read it?
                 <input type="checkbox" name="didRead" id="didRead"
               /></label>
-              <button type="submit" id="submit-btn" value="Add To Shelf">
-                Add to Shelf
-              </button>
+              <input type="submit" id="submit-btn" value="Add To Shelf">
+            </input>
             </form>
           </div>
         </div>
@@ -63,5 +75,6 @@
       <footer>By Yessi Kenney &hearts; 2026</footer>
     </div>
     <script type="text/javascript" src="script.js"></script>
+    <script type="text/javascript" src="form-validation.js"></script>
   </body>
 </html>
