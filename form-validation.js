@@ -6,11 +6,18 @@ const pagesValue = document.getElementById("pages");
 const didReadValue = document.getElementById("didRead");
 
 titleValue.addEventListener("input", validateForm);
+titleValue.addEventListener("blur", validateForm);
+
+authorValue.addEventListener("input", validateForm);
+authorValue.addEventListener("blur", validateForm);
+
+topicValue.addEventListener("input", validateForm);
+topicValue.addEventListener("blur", validateForm);
 
 function validateForm(event) {
   const input = event.currentTarget;
   if (input.validity.valueMissing) {
-    input.setCustomValidity("Field can't be blank");
+    input.setCustomValidity("Field CANNOT be blank");
   } else {
     input.setCustomValidity("");
   }

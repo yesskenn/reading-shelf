@@ -1,9 +1,9 @@
-
-@import url('https://fonts.googleapis.com/css2?family=Google+Sans+Flex:opsz,wght@6..144,1..1000&family=Montserrat:ital,wght@0,100..900;1,100..900&family=UnifrakturMaguntia&display=swap');
-
+@import url("https://fonts.googleapis.com/css2?family=Google+Sans+Flex:opsz,wght@6..144,1..1000&family=Montserrat:ital,wght@0,100..900;1,100..900&family=UnifrakturMaguntia&display=swap");
 
 /* 1. Use a more-intuitive box-sizing model */
-*, *::before, *::after {
+*,
+*::before,
+*::after {
   box-sizing: border-box;
 }
 
@@ -27,18 +27,31 @@ body {
 }
 
 /* 6. Improve media defaults */
-img, picture, video, canvas, svg {
+img,
+picture,
+video,
+canvas,
+svg {
   display: block;
   max-width: 100%;
 }
 
 /* 7. Inherit fonts for form controls */
-input, button, textarea, select {
+input,
+button,
+textarea,
+select {
   font: inherit;
 }
 
 /* 8. Avoid text overflows */
-p, h1, h2, h3, h4, h5, h6 {
+p,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
   overflow-wrap: break-word;
 }
 
@@ -46,33 +59,37 @@ p, h1, h2, h3, h4, h5, h6 {
 p {
   text-wrap: pretty;
 }
-h1, h2, h3, h4, h5, h6 {
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
   text-wrap: balance;
 }
 
 /*
   10. Create a root stacking context
 */
-#root, #__next {
+#root,
+#__next {
   isolation: isolate;
 }
 
-
-html{
+html {
   height: 100%;
   box-sizing: border-box;
 }
 body {
-  font-family: 'Google Sans Flex';
+  font-family: "Google Sans Flex";
   height: 100%;
-
 }
 
 header {
   height: 15vh;
 }
 
-h1{
+h1 {
   padding: 1em auto;
 }
 main {
@@ -90,7 +107,6 @@ main {
 
 footer {
   padding: 1em;
-  
 }
 
 .bookCover {
@@ -98,21 +114,17 @@ footer {
   padding: 10px;
   border-radius: 0.5em;
   position: relative;
-  display: grid; 
+  display: grid;
   grid-template-rows: 1fr auto;
   /* repeat(minmax(1em, auto))*/
   gap: 0.6em;
-
-
 }
 
-
-.bookTitle{
+.bookTitle {
   margin: 1em 0.15em auto auto;
- line-height: 1.1;
- font-family: "Montserrat";
- font-size: 1.65em;
- 
+  line-height: 1.1;
+  font-family: "Montserrat";
+  font-size: 1.65em;
 }
 
 .bookAuthor {
@@ -120,7 +132,7 @@ footer {
   font-weight: 600;
 }
 
-.bookTopic span{
+.bookTopic span {
   border: solid 1px #000;
   padding: 2px 4px;
   margin: auto;
@@ -138,14 +150,13 @@ footer {
   gap: 10px;
 }
 
-
 #newBook-btn {
   appearance: none;
   background-color: transparent;
-  border: 1px solid #1A1A1A;
+  border: 1px solid #1a1a1a;
   border-radius: 0.2em;
   box-sizing: border-box;
-  color: #3B3B3B;
+  color: #3b3b3b;
   cursor: pointer;
   display: inline-block;
   font-size: 16px;
@@ -158,11 +169,11 @@ footer {
   padding: 16px 24px;
   text-align: center;
   text-decoration: none;
-  transition: all 300ms cubic-bezier(.23, 1, 0.32, 1);
+  transition: all 300ms cubic-bezier(0.23, 1, 0.32, 1);
   user-select: none;
   -webkit-user-select: none;
   touch-action: manipulation;
- 
+
   will-change: transform;
 }
 
@@ -172,7 +183,7 @@ footer {
 
 #newBook-btn:hover {
   color: #fff;
-  background-color: #1A1A1A;
+  background-color: #1a1a1a;
   box-shadow: rgba(0, 0, 0, 0.25) 0 8px 15px;
   transform: translateY(-2px);
 }
@@ -181,9 +192,8 @@ footer {
   box-shadow: none;
   transform: translateY(0);
 }
-  
 
-.shelf{
+.shelf {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
   gap: 10px;
@@ -201,16 +211,16 @@ footer {
   border-radius: 0.3em;
   width: 33%;
   height: 30px;
-  position: absolute; 
+  position: absolute;
   bottom: 0;
   right: 0;
 }
 
-.readBook-label{
+.readBook-label {
   text-align: center;
 }
 
-.deleteBtn{
+.deleteBtn {
   margin: 0.35em;
   position: absolute;
   top: 0;
@@ -219,16 +229,11 @@ footer {
 input[type="checkbox"] {
   width: 1.15em;
   height: 1.15em;
-  border: 0.10em solid rgb(60, 85, 143);
-  border-radius: 0.10em;
+  border: 0.1em solid rgb(60, 85, 143);
+  border-radius: 0.1em;
   transform: translateY(-0.075em);
-
 }
-
-
 
 #bookForm {
   display: none;
-
-  
 }

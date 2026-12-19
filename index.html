@@ -24,24 +24,23 @@
         </div>
         <div id="publicLibrary">
           <div id="bookForm">
-            <form id="frm" class="getNewBook bookCover" action="" onsubmit="return validateForm()">
+            <form id="frm" class="getNewBook bookCover" action="" onsubmit="return validateForm()" noValidate>
               <label for="title"
                 >Book Title
                 <input type="text" name="title" id="title" minlength="1"
                 maxlength="80"
                 required
               /></label>
-              <p id="name-error" class="error"></p>
+            
               <label for="author"
                 >Author <input type="text" name="author" id="author"
-                minlength="2"
+                minlength="1"
                 maxlength="80"
-                placeholder="Aristotle"
+                required
               /></label>
-              <p id="name-error" class="error"></p>
               <label for="topic"
                 >Topic <em>(separate with commas)</em>
-                <input type="text" name="topic" id="topic"
+                <input type="text" name="topic" id="topic" required
               /></label>
               <label for="format"
                 >Format <select name="format" id="format"
