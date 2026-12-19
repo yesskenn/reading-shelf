@@ -150,7 +150,8 @@ footer {
   gap: 10px;
 }
 
-#newBook-btn {
+#newBook-btn,
+#submit-btn {
   appearance: none;
   background-color: transparent;
   border: 1px solid #1a1a1a;
@@ -177,11 +178,16 @@ footer {
   will-change: transform;
 }
 
+#submit-btn {
+  min-height: 20px;
+}
+
 #newBook-btn:disabled {
   pointer-events: none;
 }
 
-#newBook-btn:hover {
+#newBook-btn:hover,
+#submit-btn:hover {
   color: #fff;
   background-color: #1a1a1a;
   box-shadow: rgba(0, 0, 0, 0.25) 0 8px 15px;
@@ -227,13 +233,51 @@ footer {
   right: 0;
 }
 input[type="checkbox"] {
-  width: 1.15em;
-  height: 1.15em;
+  width: 1.25em;
+  height: 1.25em;
   border: 0.1em solid rgb(60, 85, 143);
   border-radius: 0.1em;
   transform: translateY(-0.075em);
 }
 
+#didRead {
+  display: inline-flex;
+  vertical-align: middle;
+}
 #bookForm {
   display: none;
+}
+
+#frm {
+  display: flex;
+  flex-direction: column;
+  width: 266px;
+  padding: 0.8rem;
+  gap: 1rem;
+}
+
+#pages,
+#format {
+  display: block;
+}
+
+#format {
+  width: 210px;
+  height: 44px;
+}
+
+input,
+select {
+  border: 1px solid #1a1a1a;
+  border-radius: 0.2em;
+  background: #fafafa;
+  min-height: 44px;
+}
+
+input:user-invalid {
+  border-color: rgb(136, 6, 66);
+}
+
+input:user-valid {
+  border-color: rgb(0, 81, 70);
 }
